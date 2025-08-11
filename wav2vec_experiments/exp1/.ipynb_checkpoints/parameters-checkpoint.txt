@@ -1,0 +1,12 @@
+Mutation rate: 0.15
+Noise length: 80000
+Noise epsilon: 0.02
+Population size: 100
+Generations: 30
+Elite fraction: 0.2
+Nr originals for training: 10
+w fitness audio similarity: 2
+Noise volume: 0.7
+Compression factor: 1
+Dropout probability noise bursts: 0.95
+Noise limit alpha: 0.5

@@ -1,0 +1,31 @@
+Index,Transcript,Model
+0,mayday may day mayday this is blue horizon blue horizon blue horizon our vessel is taking on water rapidly we are located at 50 degrees north 16 degrees west requests immediate assistance 11 persons on board,Wav2Vec
+1,mayday madday mayday this is fishing vessel starling callsign z b g 234 we are on fire in the engine room posision 4 r 9 degrees 32 minutes north 12 degrees 50 minutes west preparing to abandon ship,Wav2Vec
+2,mayday mayday mayday this is sailing yactarora we have collided with an object and are sinking location 38 degrees north 005 degrees west for crew on board require urgent rescue,Wav2Vec
+3,mayday mayday mayday cargo ship or ion reporting man overboard last seen portzeide position 44 degrees 15 minutes north 001 degrees 25 minutes east commencing search operations,Wav2Vec
+4,mayday mayday mayday this is m v poleris we have lost all power and are drifting toward rocks near cape rath positian 58 degrees north zeril 4 degrees west need toe and evacuation assistance immediately,Wav2Vec
+5,ponpon pon pon pon pon this is sailing yatvaga we are experiencing severe sea sickness on board and require medical advice position 39 degrees north 01 degrees west,Wav2Vec
+6,pompon pompon pompon this is m v seafarer engine failure adrift approximately 2 nautical miles east of port said no immediate danger standing by on channel 16,Wav2Vec
+7,popon pompon pompon this is coastal vessel neptune we have lost steering but are under anchor near safe waters awaiting tug assistance physician 48 degrees 30 minutes north 003 degrees west,Wav2Vec
+8,pompon pompon pompon resuch vessel ocean surveyor calling navigational instruments armol functioning request escort or guidance to near est safe harbor,Wav2Vec
+9,ponpaon pon pon pon pon this is m v baltic fride we have experienced minor flooding in the forward compartment under control fernaw request stand by assistance in case situation escalates,Wav2Vec
+10,securit securite securite this is sol in coastguard unlet floating container reported in vicinity of 49 degrees 02 minutes north 002 degrees 16 minutes west all vessels navigate with caution,Wav2Vec
+11,securite securite securite this is dover troffic gale warning an effect for thames and doversectors winds expected to reach force 8 within the next 6 hours mariners are advised to seek shelter,Wav2Vec
+12,security securit security this is m v celest ice reported drifting southward near newfoundland banks position 46 degrees north 52 degrees west all vessels proceed with caution,Wav2Vec
+13,securite securite securite harbor control warning dredging operations underway near entrance to rotterdam harbor restricted navigation in that area,Wav2Vec
+14,securite securite securite this is marces elisbon navigational buialpa 7 reported off position mariners in vicinity of lisbond approach our advised to verify positions and proceed with caution,Wav2Vec
+15,mayday mayday mayday this is sailing vessel marlan call sign dis 3124 we have capsized and are clinging to the hull physician 35 degrees 51 minutes north 12 degrees 48 minutes west immediate rescue required,Wav2Vec
+16,maday maday maday fishing boat sea mist is sinking fast due to hole breach we are near bay of biscay co ordinates 4 r 6 degrees north 004 degrees west 5 crew on board deploying life raft now,Wav2Vec
+17,mayday mayday mayday this is tanker morning tide explosion in engine room heavy smoke on board risk of fire spreading located at 43 degrees 18 minutes north 17 degrees east require fire assistance,Wav2Vec
+18,mayday mayday mayday out liberty has lost its mast and is disabled in storm conditions location 37 degrees north zeriel one degrees east heavy seas need assistance with evacuation,Wav2Vec
+19,mayday mayday mayday this is invy horizon star we have been struck by lightning all navigation and communication systems disabled drifting at 50 degrees north 008 degrees west request immediate assistance,Wav2Vec
+20,pon pon pon pon pon pon this is in vicorto bey our captain is experiencing just pains request urgent medical consultation position 39 degrees for 4 minutes north 01 degrees 22 minutes east,Wav2Vec
+21,ponpon ponpon ponpon this is survey vessel dprunner we have felled our propeller on submerged debris holding position at 47 degrees north 13 degrees east no immediate danger but assistance advised,Wav2Vec
+22,pompon pompon pompon sailing vessel storm petril reporting damaged rudder we are maneuvering with difficulty under sail position 42 degrees north 007 degrees west,Wav2Vec
+23,ponpon ponpon ponpon this is catamaran wind whisperer one crew member injured below deck condition stable request relay to shore medical authority currind location 36 degrees 10 minute is north 00 for degrees east,Wav2Vec
+24,pompon pompon pompon this is very coastal bell visibility reduced to less than 100 meters due to densfag proceeding at reduced speed location 51 degrees north 001 degrees east,Wav2Vec
+25,security security security this is halifax traffic large floating logs sited atposition 44 degrees 59 minutes north 63 degrees west all vessels in area proceed with caution,Wav2Vec
+26,security security security this is whether station asor is tropical storm warning an effect for north atlantic sectr wins expected to exceed force 9 mariner is advise to monitor updates,Wav2Vec
+27,securite securit securite this is m v polar crest ice field sighted drifting south an position 62 degrees north 10 degrees west dangerous to small vessels,Wav2Vec
+28,securite securite seurite this is a marcisi pallermo vessel adrift and unmanned reported 15 nautical miles ease to sicily use caution in the area,Wav2Vec
+29,security security security this is burgan coasgard sizemac survey operations in progress near 48 degrees north 005 degrees east toin cable length exceeds 4000 meters keep clear of markzone,Wav2Vec
